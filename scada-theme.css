@@ -1,0 +1,182 @@
+:root{
+  --bg-dark:#0b1220;
+  --panel:#0f172a;
+  --panel-border:#1e293b;
+  --accent:#00b4ff;
+  --accent2:#22c55e;
+  --warning:#facc15;
+  --danger:#ef4444;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+
+/* ===== GLOBAL OVERRIDE ===== */
+
+body{
+  background:var(--bg-dark);
+  color:var(--text);
+}
+
+/* TOP BAR */
+.topbar{
+  position:fixed;
+  left:230px;
+  right:0;
+  top:0;
+  height:55px;
+  background:#020617;
+  border-bottom:1px solid var(--panel-border);
+  display:flex;
+  align-items:center;
+  padding:0 20px;
+  z-index:50;
+}
+
+.topbar h3{
+  margin:0;
+  font-size:15px;
+  color:var(--accent);
+  letter-spacing:.5px;
+}
+
+.topbar .user{
+  margin-left:auto;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* SIDEBAR */
+.sidebar{
+  background:#020617 !important;
+  border-right:1px solid var(--panel-border);
+}
+
+.sidebar a{
+  font-size:13px;
+  color:#c7d2fe;
+}
+
+.sidebar a:hover{
+  background:#020617;
+  color:var(--accent);
+}
+
+/* MAIN */
+.main{
+  background:#020617 !important;
+  margin-top:55px;
+}
+
+/* CARD / PANEL */
+.card{
+  background:var(--panel);
+  border:1px solid var(--panel-border);
+  box-shadow:none;
+}
+
+/* KPI BOX */
+.kpi-box{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:12px;
+}
+
+.kpi{
+  background:#020617;
+  border:1px solid var(--panel-border);
+  padding:15px;
+  border-radius:10px;
+}
+
+.kpi h4{
+  margin:0;
+  font-size:12px;
+  color:var(--muted);
+}
+
+.kpi span{
+  font-size:22px;
+  font-weight:bold;
+  color:var(--accent);
+}
+
+/* AHU PANEL */
+.ahu-panel{
+  background:#020617 !important;
+  border:1px solid var(--panel-border);
+}
+
+.ahu-panel:hover{
+  background:#020617;
+  border-color:var(--accent);
+  color:var(--accent);
+}
+
+/* STATUS COLOR */
+.status-on{background:#052e16 !important;color:#22c55e}
+.status-trip{background:#450a0a !important;color:#ef4444}
+
+/* ALARM */
+.alarm-active{
+  background:#450a0a;
+  border:1px solid var(--danger);
+  color:#fecaca;
+  animation:blink 1s infinite;
+}
+
+@keyframes blink{
+  0%{opacity:1}
+  50%{opacity:.5}
+  100%{opacity:1}
+}
+
+/* TABLE */
+table{
+  background:#020617;
+  color:var(--text);
+}
+
+table th{
+  background:#020617;
+  border-bottom:2px solid var(--accent);
+}
+
+table td{
+  border-bottom:1px solid var(--panel-border);
+}
+
+/* BUTTON */
+button{
+  background:linear-gradient(135deg,#0284c7,#0ea5e9);
+  border:none;
+  color:white;
+  padding:8px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button:hover{
+  filter:brightness(1.15);
+}
+
+/* LOGIN OVERRIDE */
+#loginBox{
+  background:#020617ee;
+  border:1px solid var(--panel-border);
+  color:white;
+}
+
+#loginBox input{
+  background:#020617;
+  color:white;
+  border:1px solid var(--panel-border);
+}
+
+#loginBox button{
+  background:linear-gradient(135deg,#00b4ff,#2563eb);
+}
+
+/* MOBILE */
+body.mobile .topbar{
+  left:0;
+}
